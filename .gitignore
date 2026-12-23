@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Environments & secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Backups
+*.bak
+*.bak-*
+
+# Decision logs may hold private data
+*.jsonl
